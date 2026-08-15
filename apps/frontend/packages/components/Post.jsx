@@ -1,18 +1,12 @@
-import React, { Suspense } from 'react';
-
 const Post = ({ posts }) => {
-  // TODO: iterate through posts
-  console.log('posts', posts);
   return (
     <div className="posts">
-      <Suspense fallback={<p>Loading...</p>}>
-        {posts.map(x => (
-          <div className="post" key={x.key}>
-            <h4>{x.name}</h4>
-            <p>{x.company}</p>
-          </div>
-        ))}
-      </Suspense>
+      {posts.map((post) => (
+        <div className="post" key={post.id ?? `${post.name}-${post.company}`}>
+          <h4>{post.name}</h4>
+          <p>{post.company}</p>
+        </div>
+      ))}
     </div>
   );
 };

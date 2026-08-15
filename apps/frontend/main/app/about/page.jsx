@@ -6,7 +6,7 @@ export default function About() {
   const { setTitle } = useTitle();
   useEffect(() => {
     setTitle('About Me');
-  }, []);
+  }, [setTitle]);
 
   return (
     <div>
