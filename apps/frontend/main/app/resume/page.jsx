@@ -6,7 +6,7 @@ export default function Resume() {
   const { setTitle } = useTitle();
   useEffect(() => {
     setTitle('Resume');
-  }, []);
+  }, [setTitle]);
 
   return (
     <div>
