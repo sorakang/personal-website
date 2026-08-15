@@ -10,16 +10,14 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
-  ...compat.extends('next/core-web-vitals'),
-  'plugin:prettier/recommended',
+  ...compat.extends('next/core-web-vitals', 'plugin:prettier/recommended'),
   {
     ignores: [
-      '**/temp.js',
-      'config/*',
-      '**/.*',
-      '/node_modules',
-      '/coverage',
-      '/build',
+      '**/.next/**',
+      '**/.turbo/**',
+      '**/node_modules/**',
+      '**/coverage/**',
+      '**/build/**',
     ],
   },
 ];

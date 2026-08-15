@@ -8,14 +8,16 @@
     "apps/frontend/*"
   ],
   "scripts": {
+    "setup": "npm install && npm run setup --workspace=backend",
     "dev": "turbo run dev --parallel",
     "build": "turbo run build",
-    "start": "turbo run start"
+    "start": "turbo run start",
+    "lint": "turbo run lint"
   },
   "packageManager": "npm@7.20.0",
   "dependencies": {
     "dotenv": "^16.4.7",
-    "next": "15.1.7",
+    "next": "^15.3.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
